@@ -1,0 +1,14 @@
+schema_version = 1
+
+[browser]
+directories_first = false
+group_by = "none"
+hidden_last = true
+remember_folder_views = true
+show_hidden = true
+show_preview = false
+show_recent = false
+show_sidebar = true
+sort_by = "name"
+sort_descending = false
+view_mode = "grid"
