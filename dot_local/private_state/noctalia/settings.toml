@@ -1,10 +1,10 @@
-config_version = 16
+config_version = 20
 
 [bar.default]
-background_opacity = 0.97999997809529305
+background_opacity = 0.979999978095293
 capsule = true
 capsule_padding = 7.0
-capsule_thickness = 0.74999998696148396
+capsule_thickness = 0.749999986961484
 center = [ "launcher", "clock", "notifications" ]
 end = [
     "privacy",
@@ -47,7 +47,7 @@ widget_order = []
     [desktop_widgets.widget]
 
 [dock]
-background_opacity = 0.99999997764825821
+background_opacity = 0.9999999776482582
 
 [lockscreen]
 blur_intensity = 0.0
@@ -167,7 +167,7 @@ widget_order = [
         clock_style = "digital"
 
 [notification]
-background_opacity = 0.99999997764825821
+background_opacity = 0.9999999776482582
 filter_order = [ "filter" ]
 history_retention_hours = 24
 
@@ -181,7 +181,7 @@ history_retention_hours = 24
     show_toast = false
 
 [osd]
-background_opacity = 0.99999997764825821
+background_opacity = 0.9999999776482582
 offset_x = 25
 offset_y = 150
 position = "bottom_center"
@@ -228,7 +228,9 @@ font_family = "Readex Pro"
         "org.keepassxc.KeePassXC",
         "blender",
         "localsend",
-        "firefox"
+        "firefox",
+        "com.chatterino.chatterino",
+        "dev.noctalia.luciole"
     ]
     show_app_actions = true
 
@@ -302,23 +304,23 @@ source = "wallpaper"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
-    builtin_ids = [ "btop", "gtk3", "gtk4", "ghostty", "hyprland", "kitty", "qt" ]
-    community_ids = [ "chromium-based", "pywalfox", "ungoogled-chromium", "zen-browser", "neovim", "obsidian", "zed" ]
+    builtin_ids = [ "btop", "gtk3", "gtk4", "ghostty", "hyprland", "kitty", "luciole", "qt" ]
+    community_ids = [ "chromium-based", "pywalfox", "ungoogled-chromium", "zen-browser", "neovim", "obsidian", "vscode", "zed" ]
 
 [wallpaper]
 directory = "/home/alvaniss/Wallpapers"
 
     [wallpaper.default]
-    path = "/home/alvaniss/Wallpapers/HTjTdX9bMAAAOKi.jpg"
+    path = "/home/alvaniss/Wallpapers/Photo_8.jpg"
 
     [wallpaper.last]
-    path = "/home/alvaniss/Wallpapers/HTjTdX9bMAAAOKi.jpg"
+    path = "/home/alvaniss/Wallpapers/Photo_8.jpg"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/alvaniss/Wallpapers/HTjTdX9bMAAAOKi.jpg"
+    path = "/home/alvaniss/Wallpapers/Photo_8.jpg"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/alvaniss/Wallpapers/HTjTdX9bMAAAOKi.jpg"
+    path = "/home/alvaniss/Wallpapers/Photo_8.jpg"
 
 [widget.color_picker]
 glyph = "color-picker"
@@ -347,7 +349,7 @@ type = "noctalia/screen_recorder:recorder"
 [widget.separator]
 capsule = false
 color = "outline_variant"
-scale = 0.85000000000000009
+scale = 0.8500000000000001
 text = " | "
 type = "text"
 

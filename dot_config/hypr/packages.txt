@@ -34,10 +34,7 @@ keepassxc
 libreoffice-fresh
 localsend
 mission-center
-nautilus
-nautilus-copy-path
-nautilus-checksums
-nautilus-image-converter
+luciole
 noctalia
 noctalia-greeter
 obs-studio

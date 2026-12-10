@@ -1,10 +1,9 @@
 -- app binds
-hl.bind("SUPER + E", hl.dsp.exec_cmd("nautilus --new-window"))
-hl.bind("SUPER + B", hl.dsp.exec_cmd("helium-browser"))
+hl.bind("SUPER + E", hl.dsp.exec_cmd("luciole"))
+hl.bind("SUPER + B", hl.dsp.exec_cmd("zen-browser"))
 hl.bind("SUPER + Z", hl.dsp.exec_cmd("zeditor"))
 hl.bind("SUPER + RETURN", hl.dsp.exec_cmd("kitty"))
 hl.bind("SUPER + SPACE", hl.dsp.exec_cmd("noctalia msg panel-toggle launcher"))
-
 
 -- utility binds
 hl.bind("SUPER + SHIFT + V", hl.dsp.exec_cmd("noctalia msg panel-toggle clipboard"))
